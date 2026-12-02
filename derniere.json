@@ -1,18 +1,41 @@
 {
- "version": "1.325",
- "numero": 325,
- "date": "27/11/2026",
+ "version": "1.339",
+ "numero": 339,
+ "date": "02/12/2026",
  "versions": [
   {
+   "version": "1.339",
+   "elements": [
+    {
+     "titre": "Encaisser des arriérés",
+     "apport": "Nouveau bouton dans Loyers pour les mois qu'un locataire devait avant que Gérimo ne compte ses loyers. On cherche le locataire, on le choisit, on indique le nombre de mois dus (au loyer de l'époque) et le montant versé : Gérimo montre les mois soldés et ce qui reste, le surplus restant sur le mois suivant. Reçu détaillé, quittance de recouvrement pour les mois soldés, confirmation WhatsApp avec le reste, et liste des arriérés à recouvrer. L'argent apparaît dans la Trésorerie et les Rapports du mois (commission comprise), sans mettre le locataire en retard ni lui donner de pénalité. Marche aussi hors réseau : bon provisoire tout de suite, reçu officiel au retour du serveur. Si le locataire verse plus que ses arriérés, ceux-ci sont soldés et le surplus paie ses prochains loyers (mois complets), avec un second reçu et sa quittance."
+    },
+    {
+     "titre": "Écrans plus légers",
+     "apport": "Moins de phrases d'explication dans les pages, fenêtres et formulaires : on voit les titres et les champs. Les indications utiles s'affichent en court quand la souris passe sur le champ (sur téléphone, quand on le touche)."
+    },
+    {
+     "titre": "Mois payés dans une liste déroulante",
+     "apport": "À l'encaissement d'un loyer, un seul champ « Mois payés » résume le choix (par exemple « novembre 2026 → janvier 2027 · 3 mois, dont 1 en retard ») ; un clic ouvre la liste des mois à cocher. Le formulaire est plus léger."
+    },
+    {
+     "titre": "Case de remise de la pénalité toujours visible",
+     "apport": "À l'encaissement d'un loyer, la case « Remettre la pénalité de retard » reste toujours affichée. Quand il n'y a pas de pénalité, elle l'indique (pas de retard, ou pénalités arrêtées dans les Réglages)."
+    }
+   ],
+   "numero": 339,
+   "date": "02/12/2026"
+  },
+  {
    "version": "1.325",
+   "numero": 325,
    "date": "27/11/2026",
    "elements": [
     {
      "titre": "Améliorations et corrections",
      "apport": "Le logiciel est plus fiable et plus agréable."
     }
-   ],
-   "numero": 325
+   ]
   },
   {
    "version": "1.317",
@@ -88,7 +111,7 @@
     },
     {
      "titre": "Clés, porte par porte",
-     "apport": "Dans l'état des lieux, chaque porte a sa ligne (intérieur ou extérieur, clé, badge, télécommande ou cadenas) : on note le nombre de clés du trousseau complet et le nombre remis, et Gérimo affiche tout seul « Complet » ou « Incomplet — il manque 1 ». À la sortie, les clés remises à l'entrée sont rappelées, et celles qui ne sont pas rendues sont signalées. Le PDF montre le tableau des clés."
+     "apport": "Dans l'état des lieux, chaque porte a sa ligne (intérieur ou extérieur, clé, badge, télécommande ou cadenas) : on note le nombre de clés du trousseau complet et le nombre remis, et Gérimo affiche tout seul « Complet » ou « Incomplet : il manque 1 ». À la sortie, les clés remises à l'entrée sont rappelées, et celles qui ne sont pas rendues sont signalées. Le PDF montre le tableau des clés."
     },
     {
      "titre": "Signatures sur l'aperçu de l'état des lieux",
@@ -379,107 +402,68 @@
      "apport": "Paramètres → Reprise de données accepte maintenant un « Historique des loyers » : ce que chaque locataire a versé, mois par mois, dans les anciens classeurs de l’agence. Le rapport par bien, le rapport annuel, le rapport par locataire, les statistiques et les relevés des propriétaires montrent alors aussi les mois d’avant Gérimo. Les locataires partis avant Gérimo apparaissent comme « anciens locataires ». Cet historique ne crée ni contrat, ni impayé, ni encaissement, et l’import peut être annulé."
     }
    ]
-  },
-  {
-   "version": "1.260",
-   "numero": 260,
-   "date": "21/11/2026",
-   "elements": [
-    {
-     "titre": "Guichet Mobile Money : montants sur une seule ligne",
-     "apport": "Sur un grand écran, le « F » des soldes (espèces, puces, commissions) ne passe plus tout seul à la ligne : chaque montant se lit d'un coup d'œil."
-    },
-    {
-     "titre": "Écran de connexion adapté à votre métier",
-     "apport": "Une boutique ou une agence Mobile Money ne voit plus « Gestion locative » ni « cités/biens » sur l'écran de connexion : seuls les mots de son activité s'affichent."
-    },
-    {
-     "titre": "Guichet Mobile Money : l'opérateur choisi bien visible",
-     "apport": "L'opérateur choisi (Orange, MTN, Moov ou Wave) est coché, coloré et mis en avant, et les autres sont grisés : impossible de se tromper de puce avant de valider."
-    },
-    {
-     "titre": "Caisse : quantité exacte d'un coup",
-     "apport": "Chaque article de la caisse a une petite icône panier : elle permet de taper la quantité voulue (ex : 24 cahiers, ou 3 paquets de 10) pour une grosse commande. Toucher l'article ajoute toujours 1."
-    },
-    {
-     "titre": "Douchette : scanner à tout moment",
-     "apport": "À la caisse, le lecteur de code-barres marche même si le curseur n'est pas dans la case de recherche, et il reconnaît aussi les codes avec des lettres. Un code inconnu indique où l'ajouter."
-    },
-    {
-     "titre": "Arrivage : scanner les articles livrés",
-     "apport": "Pendant la saisie d'un arrivage, scanner un article l'ajoute à la liste et place le curseur sur sa quantité."
-    },
-    {
-     "titre": "Boutique et Mobile Money : plus aucune trace de l'immobilier",
-     "apport": "Sans l'immobilier dans la licence, les écrans communs ne parlent plus de propriétaires, de locataires, de loyers ni de biens : soldes des comptes, dépenses (toutes au nom de l'entreprise), agenda, annonces (texte libre), carnet de RIB et paramètres."
-    },
-    {
-     "titre": "Appareil photo seulement sur téléphone",
-     "apport": "Sur ordinateur, c'est la douchette qui scanne : le bouton appareil photo n'y apparaît plus. Sur téléphone et tablette, il reste là pour scanner un code-barres sans douchette."
-    }
-   ]
   }
  ],
  "nouveautes": [
   {
+   "date": "02/12/2026",
+   "texte": "Encaisser des arriérés : Nouveau bouton dans Loyers pour les mois qu'un locataire devait avant que Gérimo ne compte ses loyers. On cherche le locataire, on le choisit, on indique le nombre de mois dus (au loyer de l'époque) et le montant versé : Gérimo montre les mois soldés et ce qui reste, le surplus restant sur le mois suivant. Reçu détaillé, quittance de recouvrement pour les mois soldés, confirmation WhatsApp avec le reste, et liste des arriérés à recouvrer. L'argent apparaît dans la Trésorerie et les Rapports du mois (commission comprise), sans mettre le locataire en retard ni lui donner de pénalité. Marche aussi hors réseau : bon provisoire tout de suite, reçu officiel au retour du serveur. Si le locataire verse plus que ses arriérés, ceux-ci sont soldés et le surplus paie ses prochains loyers (mois complets), avec un second reçu et sa quittance."
+  },
+  {
+   "date": "02/12/2026",
+   "texte": "Écrans plus légers : Moins de phrases d'explication dans les pages, fenêtres et formulaires : on voit les titres et les champs. Les indications utiles s'affichent en court quand la souris passe sur le champ (sur téléphone, quand on le touche)."
+  },
+  {
+   "date": "02/12/2026",
+   "texte": "Mois payés dans une liste déroulante : À l'encaissement d'un loyer, un seul champ « Mois payés » résume le choix (par exemple « novembre 2026 → janvier 2027 · 3 mois, dont 1 en retard ») ; un clic ouvre la liste des mois à cocher. Le formulaire est plus léger."
+  },
+  {
+   "date": "02/12/2026",
+   "texte": "Case de remise de la pénalité toujours visible : À l'encaissement d'un loyer, la case « Remettre la pénalité de retard » reste toujours affichée. Quand il n'y a pas de pénalité, elle l'indique (pas de retard, ou pénalités arrêtées dans les Réglages)."
+  },
+  {
    "date": "27/11/2026",
-   "texte": "Améliorations et corrections — Le logiciel est plus fiable et plus agréable."
+   "texte": "Améliorations et corrections : Le logiciel est plus fiable et plus agréable."
   },
   {
    "date": "26/11/2026",
-   "texte": "Améliorations et corrections — Le logiciel est plus fiable et plus agréable."
+   "texte": "Améliorations et corrections : Le logiciel est plus fiable et plus agréable."
   },
   {
    "date": "25/11/2026",
-   "texte": "Formulaires plus lisibles — Le champ dans lequel on écrit est entouré d'un contour bien plus épais. Les montants (loyer, caution, avance, prix…) s'écrivent en gras et en terracotta. Dans le contrat : « Loyer payé en » à côté du montant du loyer, caution et avance sur la même ligne, et « Statut du contrat » avec « Date du jour » en dernier."
+   "texte": "Formulaires plus lisibles : Le champ dans lequel on écrit est entouré d'un contour bien plus épais. Les montants (loyer, caution, avance, prix…) s'écrivent en gras et en terracotta. Dans le contrat : « Loyer payé en » à côté du montant du loyer, caution et avance sur la même ligne, et « Statut du contrat » avec « Date du jour » en dernier."
   },
   {
    "date": "25/11/2026",
-   "texte": "Relancer tous les retards — Dans Loyers, le bouton « Relancer les retards (n) » prépare d'un coup les messages WhatsApp de tous les locataires en retard : il ne reste qu'à appuyer sur Envoyer pour chacun, l'un après l'autre."
+   "texte": "Relancer tous les retards : Dans Loyers, le bouton « Relancer les retards (n) » prépare d'un coup les messages WhatsApp de tous les locataires en retard : il ne reste qu'à appuyer sur Envoyer pour chacun, l'un après l'autre."
   },
   {
    "date": "25/11/2026",
-   "texte": "Récapitulatif du matin — À la première ouverture de la journée, une fenêtre résume ce qui vous attend : loyers attendus dans les 5 jours, retards (avec un bouton pour relancer), contrats qui se terminent bientôt, états des lieux à faire. Une ligne touchée mène directement au bon écran."
+   "texte": "Récapitulatif du matin : À la première ouverture de la journée, une fenêtre résume ce qui vous attend : loyers attendus dans les 5 jours, retards (avec un bouton pour relancer), contrats qui se terminent bientôt, états des lieux à faire. Une ligne touchée mène directement au bon écran."
   },
   {
    "date": "25/11/2026",
-   "texte": "Recherche par téléphone — Tapez le numéro d'un locataire dans la barre de recherche : sa fiche rapide s'affiche en tête (logement, loyer, ce qu'il doit ou « À jour »), avec les boutons Encaisser, Voir le contrat et WhatsApp."
+   "texte": "Recherche par téléphone : Tapez le numéro d'un locataire dans la barre de recherche : sa fiche rapide s'affiche en tête (logement, loyer, ce qu'il doit ou « À jour »), avec les boutons Encaisser, Voir le contrat et WhatsApp."
   },
   {
    "date": "25/11/2026",
-   "texte": "Photo sur l'élément abîmé — Dans l'état des lieux, chaque élément (robinet, carrelage, porte…) a son propre appareil photo. La photo s'affiche sous la ligne de l'élément, et le PDF l'imprime juste sous la ligne concernée."
+   "texte": "Photo sur l'élément abîmé : Dans l'état des lieux, chaque élément (robinet, carrelage, porte…) a son propre appareil photo. La photo s'affiche sous la ligne de l'élément, et le PDF l'imprime juste sous la ligne concernée."
   },
   {
    "date": "25/11/2026",
-   "texte": "Photos d'entrée et de sortie côte à côte — À l'état des lieux de sortie, les photos prises à l'entrée s'affichent à côté de celles de la sortie, à l'écran comme dans le PDF : on voit d'un coup d'œil ce qui s'est abîmé."
+   "texte": "Photos d'entrée et de sortie côte à côte : À l'état des lieux de sortie, les photos prises à l'entrée s'affichent à côté de celles de la sortie, à l'écran comme dans le PDF : on voit d'un coup d'œil ce qui s'est abîmé."
   },
   {
    "date": "25/11/2026",
-   "texte": "Travaux à prévoir après un départ — À la sortie, Gérimo dresse la liste de ce qui s'est abîmé et des clés non rendues. On note un coût estimé pour chaque réparation (total en bas, repris dans le PDF), et le bouton « Dépense » prépare la dépense de réparation déjà remplie."
+   "texte": "Travaux à prévoir après un départ : À la sortie, Gérimo dresse la liste de ce qui s'est abîmé et des clés non rendues. On note un coût estimé pour chaque réparation (total en bas, repris dans le PDF), et le bouton « Dépense » prépare la dépense de réparation déjà remplie."
   },
   {
    "date": "25/11/2026",
-   "texte": "Erreurs sous le bon champ — Quand une saisie ne va pas, le message s'affiche en rouge juste sous le champ concerné, qui est entouré de rouge ; l'écran va directement dessus. Le rouge disparaît dès qu'on corrige."
+   "texte": "Erreurs sous le bon champ : Quand une saisie ne va pas, le message s'affiche en rouge juste sous le champ concerné, qui est entouré de rouge ; l'écran va directement dessus. Le rouge disparaît dès qu'on corrige."
   },
   {
    "date": "25/11/2026",
-   "texte": "Champs obligatoires repérés — Un petit point terracotta après le titre signale les champs à remplir obligatoirement."
-  },
-  {
-   "date": "25/11/2026",
-   "texte": "Montants faciles à lire — En tapant un montant, les milliers se séparent tout seuls : 1250000 devient 1 250 000."
-  },
-  {
-   "date": "25/11/2026",
-   "texte": "Couleurs plus nettes — Les titres des champs s'affichent en bleu marine, plus foncés et plus épais : on les lit d'un coup d'œil. Le texte est plus contrasté, les contours des champs plus visibles, et les couleurs (vert, terracotta, bleu) un peu plus vives."
-  },
-  {
-   "date": "25/11/2026",
-   "texte": "Fenêtres bien en avant — Quand une fenêtre s'ouvre, le reste de l'écran s'assombrit et devient flou, et la fenêtre apparaît en douceur : on voit tout de suite où regarder. Sur ordinateur, on peut taper directement dans son premier champ."
-  },
-  {
-   "date": "25/11/2026",
-   "texte": "Connexion plus simple — Plus besoin de choisir son profil (Admin, Gestionnaire, Caisse, Comptable) : on tape seulement son identifiant et son mot de passe, et Gérimo ouvre les écrans de son profil. Un message d'accueil rappelle le profil ouvert. Un œil permet d'afficher le mot de passe pendant qu'on le tape. Sous le nom de l'entreprise, la mention suit le métier : « Gestion immobilière », « Gestion de boutique »… ou « Logiciel de gestion » avec la liste des métiers quand il y en a plusieurs."
+   "texte": "Champs obligatoires repérés : Un petit point terracotta après le titre signale les champs à remplir obligatoirement."
   }
  ],
  "modules": [
@@ -575,5 +559,5 @@
   "winreg",
   "zipfile"
  ],
- "fichier": "paquets/Gerimo-1.325.zip"
+ "fichier": "paquets/Gerimo-1.339.zip"
 }
