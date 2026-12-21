@@ -1,10 +1,63 @@
 {
- "version": "1.339",
- "numero": 339,
- "date": "02/12/2026",
+ "version": "1.358",
+ "numero": 358,
+ "date": "21/12/2026",
  "versions": [
   {
+   "version": "1.358",
+   "elements": [
+    {
+     "titre": "Rapport par bien : début ou fin de mois",
+     "apport": "Dans le rapport par bien (écran, PDF et Excel), les locataires qui paient en début de mois s'affichent en bleu, ceux qui paient en fin de mois en noir. Une petite légende le rappelle sous le tableau. La barre de recherche du rapport est plus courte et placée à droite."
+    },
+    {
+     "titre": "Encaisser un loyer : « Loyer mensuel » d'office",
+     "apport": "En ouvrant l'encaissement d'un loyer, le motif proposé est toujours « Loyer mensuel ». Pour la caution et l'avance, il suffit de choisir « Caution/avance » dans la liste."
+    },
+    {
+     "titre": "Caution et avance enregistrées avec le contrat",
+     "apport": "En enregistrant un nouveau bail, la case « Versées à la signature » (cochée d'office) enregistre la caution et les mois d'avance en même temps que le contrat, avec leur mode de paiement : plus besoin de passer par Loyers. Les mois d'avance s'affichent aussitôt « Payé » dans Loyers, où se trouvent leur reçu et leur quittance. Les reçus n'écrivent plus « non versée » à côté de la caution."
+    },
+    {
+     "titre": "Exporter un contrat en PDF ou en Word",
+     "apport": "Sur chaque contrat (location ou gestion), le bouton « Exporter » propose deux choix : PDF, prêt à imprimer, ou Word, déjà rempli avec les informations du contrat, pour le modifier avant de l'imprimer."
+    },
+    {
+     "titre": "Argent du propriétaire : avec ou sans son accord",
+     "apport": "Dans Paramètres → Réglages, vous choisissez si une dépense à la charge du propriétaire est retirée d'office de son reversement (comme avant) ou seulement avec son accord. Dans ce cas, la dépense indique comment il a donné son accord (appel, WhatsApp / SMS, écrit) ou « En attente » : elle n'est retirée qu'une fois l'accord noté, avec le bouton « Accord reçu » de sa fiche."
+    },
+    {
+     "titre": "Encaisser un loyer : recherche du locataire",
+     "apport": "Au-dessus de la liste des contrats, un champ « Rechercher le locataire » : on tape un nom, un téléphone, un logement ou un numéro de contrat, et la liste ne garde que les contrats qui correspondent. S'il n'en reste qu'un, il est choisi tout seul. Plus besoin de faire défiler une longue liste."
+    },
+    {
+     "titre": "Page de connexion épurée",
+     "apport": "Les champs de connexion n'affichent plus d'exemple grisé (comme « awa.kone ») : seulement leur titre."
+    },
+    {
+     "titre": "Contrat de gestion avec le propriétaire",
+     "apport": "Contrats s'ouvre sur deux tuiles : « Contrat de location » (les baux des locataires) et « Contrat de gestion » (Admin). Le contrat de gestion lie l'agence à un propriétaire pour un de ses biens : commission de l'agence, jour de reversement, dates et conditions particulières. Il s'imprime en PDF, prêt à signer, et sa commission devient celle du bien, déduite à chaque encaissement. Un article règle les retards et impayés des locataires : l'agence n'avance jamais les loyers, un loyer payé en retard est reversé au reversement suivant, relances puis mise en demeure au 15, l'agence agit seule (résiliation, expulsion, justice, départs des locataires) en informant le propriétaire, la remise en état entre deux locataires (la caution répare ce que le locataire a abîmé, jamais les grosses réparations du bâtiment, à la charge du propriétaire) et l'argent du propriétaire, jamais dépensé sans son accord : il autorise l'agence à l'utiliser ou paie lui-même, et la pénalité de retard telle que réglée dans les Réglages. « Gestion immobilière » n'est plus proposé comme type de bail."
+    },
+    {
+     "titre": "Supprimer un contrat",
+     "apport": "L'Admin peut maintenant supprimer un contrat même s'il a déjà des paiements, des reçus ou un état des lieux (mot de passe Admin redemandé). Le contrat disparaît des listes et part dans la Corbeille avec tout ce qui en dépend ; « Restaurer » le remet tel qu'il était, mois payés et reçus compris."
+    },
+    {
+     "titre": "Corbeille à portée de main",
+     "apport": "Une icône Corbeille, sous « Signaler un problème » dans la barre de droite (Admin), montre tout ce qui a été supprimé. Le bouton Rafraîchir reste bien à l'écart des autres icônes. Chaque élément a son bouton « Restaurer ». Les suppressions de la Boutique, du Mobile Money et de la Ferme peuvent aussi être restaurées."
+    },
+    {
+     "titre": "État des lieux : « Total des clés/trousseau »",
+     "apport": "Dans le tableau des clés (écran et PDF), la colonne s'appelle maintenant « Total des clés/trousseau »."
+    }
+   ],
+   "numero": 358,
+   "date": "21/12/2026"
+  },
+  {
    "version": "1.339",
+   "numero": 339,
+   "date": "02/12/2026",
    "elements": [
     {
      "titre": "Encaisser des arriérés",
@@ -22,9 +75,7 @@
      "titre": "Case de remise de la pénalité toujours visible",
      "apport": "À l'encaissement d'un loyer, la case « Remettre la pénalité de retard » reste toujours affichée. Quand il n'y a pas de pénalité, elle l'indique (pas de retard, ou pénalités arrêtées dans les Réglages)."
     }
-   ],
-   "numero": 339,
-   "date": "02/12/2026"
+   ]
   },
   {
    "version": "1.325",
@@ -219,192 +270,53 @@
      "apport": "La quittance de loyer n’imprime plus le paragraphe « … déclare avoir reçu …, sous réserve de tous droits » : elle commence directement par le locataire, le logement, la période et la somme."
     }
    ]
-  },
-  {
-   "version": "1.288",
-   "numero": 288,
-   "date": "23/11/2026",
-   "elements": [
-    {
-     "titre": "Nouveau métier : Ferme (volaille)",
-     "apport": "Gérimo suit maintenant un élevage de volaille : poulets de chair, poules pondeuses, poulets traditionnels et pintades. Chaque arrivage de poussins devient une « lot » rangée dans son poulailler. Chaque jour, le chef de ferme note en une seule fois, pour tous les lots, les morts (et leur cause), les œufs ramassés et l'aliment donné. Gérimo affiche en grand les sujets vivants, l'âge, la mortalité, les œufs du jour et le taux de ponte, et prévient quand il y a beaucoup de morts ou quand le suivi d'hier a été oublié. Le chef de ferme ne voit pas l'argent : le prix des poussins est noté par la Caisse ou l'Admin."
-    },
-    {
-     "titre": "La Ferme a son propre style",
-     "apport": "Couleurs de la ferme (paille, jaune poussin, vert prairie), un dessin pour chaque volaille (poulet de chair, pondeuse, poulet traditionnel, pintade), des tableaux clairs et des mots simples. Dans le suivi du jour, on coche les volailles à suivre ; une fois enregistré, le suivi s'affiche en résumé et ne se modifie plus par erreur (bouton « Modifier ce suivi » pour le corriger)."
-    },
-    {
-     "titre": "Tout Gérimo aux couleurs de la ferme",
-     "apport": "Chez un éleveur (licence Ferme seule), tout le logiciel prend les couleurs de la ferme : accueil, menu, dépenses, trésorerie, agenda et paramètres. L'accueil montre « La ferme aujourd'hui » : volailles en vie, œufs ramassés, morts de la semaine et suivis à faire. Le module Ferme a son dessin (une ferme avec sa poule et son poussin), et les morts sont représentés par un poulet couché sur le dos."
-    },
-    {
-     "titre": "Ferme : stock des aliments et produits",
-     "apport": "La Ferme suit le stock des aliments, vaccins, médicaments et vitamines, matériel et litière, chacun avec son dessin. L'aliment s'achète en sacs et se compte en kg (1 250 kg = 25 sacs). L'aliment noté dans le suivi du jour sort tout seul du stock : il suffit de choisir l'aliment sur la ligne du lot. On note aussi ce qui est utilisé ou perdu (sacs mouillés, rats…), et l'Admin corrige le stock après un comptage. Gérimo prévient quand un produit est presque fini."
-    },
-    {
-     "titre": "Ferme : achats et ce que je dois aux fournisseurs",
-     "apport": "Chaque achat (aliments, vaccins…) augmente le stock tout de suite. Il peut être payé en entier, en partie ou à crédit : « Ce que je dois » montre ce qui reste à payer à chaque fournisseur, et on paie en un clic. Le chef de ferme peut noter ce qui est arrivé sans les prix ; la Caisse les complète. Les paiements apparaissent dans la Trésorerie, la comptabilité et le résultat."
-    },
-    {
-     "titre": "Couleurs plus contrastées chez un éleveur",
-     "apport": "Le menu et le bandeau « Bonjour » prennent le jaune clair et le marron du logo Gérimo. Les textes sont plus foncés, et les barres de recherche ont un vrai cadre bien visible."
-    },
-    {
-     "titre": "Ferme : tous les animaux, pas seulement la volaille",
-     "apport": "La Ferme suit maintenant toutes les espèces : volailles (chair, pondeuses, traditionnels, pintades, canards), lapins, aulacodes, porcs, moutons, chèvres, bovins et poissons, chacune avec son dessin. L'Admin peut en ajouter d'autres (cailles, escargots…) et retirer celles qu'il n'élève pas, dans « Bâtiments et animaux ». Le suivi du jour montre les bonnes cases selon l'espèce : naissances pour les lapins ou les porcs, œufs pour les pondeuses, lait pour les chèvres et les vaches. Les poulaillers deviennent des bâtiments (poulailler, clapier, porcherie, étable, bassin…)."
-    },
-    {
-     "titre": "Ferme : santé des animaux",
-     "apport": "L'Admin écrit une fois le programme des vaccins de chaque espèce (exemple : Gumboro à 7 jours). Pour chaque lot, Gérimo calcule les dates, les montre dans l'Agenda et prévient la veille, le jour même et en cas de retard. Un vaccin ou un traitement fait se note en un clic (« C'est fait »). Le produit ne sort du stock que si le flacon est fini : s'il en reste, on laisse la case cochée. Quand il n'y a plus aucun flacon, Gérimo empêche de noter le soin et prévient qu'il faut racheter le produit."
-    },
-    {
-     "titre": "Ferme : pesées et courbe de croissance",
-     "apport": "On pèse quelques animaux et on écrit leur poids total : Gérimo calcule le poids moyen, le compare au poids attendu pour l'âge et dessine la courbe de croissance du lot. Il prévient quand un lot grossit trop lentement. L'Admin peut adapter les poids attendus de chaque espèce."
-    },
-    {
-     "titre": "Ferme : visites du vétérinaire",
-     "apport": "Chaque visite est notée avec ce que le vétérinaire a vu et ses conseils, pour un lot ou pour toute la ferme. Son prix, noté par la Caisse ou l'Admin, s'ajoute tout seul aux Dépenses. La fiche de chaque lot montre ses vaccins, ses traitements, sa courbe de croissance et les visites."
-    },
-    {
-     "titre": "Ferme : âge des animaux",
-     "apport": "Gérimo donne l'âge de chaque lot et de chaque animal : âge à l'arrivée, temps passé à la ferme et âge aujourd'hui, écrit simplement (12 jours, 5 mois, 2 ans 3 mois). Pour un animal dont on connaît la date de naissance, l'âge se calcule tout seul."
-    },
-    {
-     "titre": "Ferme : fiches techniques des animaux",
-     "apport": "Chaque animal étiqueté peut avoir sa fiche : n° de boucle ou d'étiquette, race, sexe, parents, génération, état de santé, pesées, caractéristiques particulières (yeux bleus, oreilles tombantes…). Gérimo propose un modèle complet pour chaque espèce : races courantes, cases propres (robe, pelage, cornes…) et repères (âge de mise à la reproduction, gestation, portée, sevrage, poids adulte). L'Admin peut adapter ces modèles."
-    },
-    {
-     "titre": "Ferme : reproduction",
-     "apport": "Les accouplements se notent en un clic : Gérimo calcule la date de contrôle et la date de mise bas selon l'espèce, les met dans l'Agenda et prévient. À la naissance, on note les nés vivants, les morts-nés, les mâles et les femelles : les petits ont chacun leur fiche (parents et génération remplis tout seuls) ou sont comptés dans un lot."
-    },
-    {
-     "titre": "Ferme : statistiques par espèce",
-     "apport": "Pour chaque espèce : nombre de mâles et de femelles, répartition par âge avec le poids moyen, mortalité, petits par portée, morts-nés, réussite des accouplements, survie jusqu'au sevrage, races les plus résistantes et meilleures mères."
-    },
-    {
-     "titre": "Ferme : ventes",
-     "apport": "Vendez les animaux (à la pièce ou au kilo, d'un lot ou un animal avec fiche), les œufs au plateau, le lait ou d'autres produits. Paiement comptant, en partie ou à crédit (avec le nom du client), encaissement plus tard en un clic et rappel WhatsApp. Les animaux vendus sortent de leur lot, et l'argent arrive dans la Trésorerie."
-    },
-    {
-     "titre": "Ferme : rentabilité",
-     "apport": "Un tableau du business de la ferme : revenus, charges, bénéfice ou perte écrits en grand, pertes (animaux morts estimés à leur coût, produits perdus, œufs cassés, morts-nés), mois par mois et par espèce. Pour chaque lot : son bénéfice, son prix de revient (par animal, par kg, par œuf ou par litre) et son rendement (aliment pour 1 kg vendu, œufs pour 100 poules)."
-    },
-    {
-     "titre": "Ferme : dessins selon l'espèce",
-     "apport": "Les dessins suivent l'espèce choisie : un lapin pour les lapins, un porc pour les porcs… Les morts, les naissances, les mâles et les femelles ont leur petite marque sur le dessin de l'espèce. Le fond des écrans de la ferme est blanc et les cartes de chiffres ont un fin contour."
-    },
-    {
-     "titre": "Ferme : dépense rattachée à un lot",
-     "apport": "Dans une dépense de l'entreprise (salaire d'un ouvrier, électricité d'un bâtiment, transport des animaux…), on peut choisir le lot de la ferme qui la porte : elle compte alors dans le bénéfice de ce lot (Ferme → Rentabilité). Le prix d'une visite du vétérinaire pour un lot y est rattaché tout seul."
-    },
-    {
-     "titre": "Ferme : reçu de vente",
-     "apport": "Chaque vente de la ferme a son reçu à imprimer (PDF) : client, ce qui est vendu, total, montant payé, reste à payer et somme en lettres, avec l'identité de votre entreprise."
-    },
-    {
-     "titre": "Rentabilité : un module à part",
-     "apport": "Chez un éleveur, la Rentabilité a sa propre carte sur l'accueil et dans le menu, avec ses rubriques : Résultat (revenus, charges, bénéfice ou perte, mois par mois), Ventes, Par lot (bénéfice, prix de revient, rendement), Par espèce et Pertes."
-    },
-    {
-     "titre": "Cartes de chiffres plus lisibles",
-     "apport": "Dans la Ferme et la Rentabilité, le titre de chaque carte est écrit au-dessus du chiffre, avec une petite icône simple (patte, œuf, pièces, seringue…). Les dessins sont plus petits."
-    },
-    {
-     "titre": "Ferme : « lot » au lieu de « bande »",
-     "apport": "Partout dans la Ferme et la Rentabilité, on parle maintenant de « lot » : le mot des éleveurs, valable pour toutes les espèces (un lot de poulets, de lapins, de porcs, de poissons). Les nouveaux lots sont numérotés LOT-2026-001, LOT-2026-002…"
-    },
-    {
-     "titre": "Ferme : stock d'œufs",
-     "apport": "Les œufs ramassés (suivi du jour) entrent en stock, affiché en œufs et en plateaux de 30. Les ventes d'œufs, les œufs mis à couver, mangés à la maison ou perdus en sortent ; on note aussi les œufs achetés, et l'Admin corrige après un comptage. Gérimo refuse de vendre ou de couver plus d'œufs qu'il n'y en a."
-    },
-    {
-     "titre": "Ferme : couvoir",
-     "apport": "Mettez des œufs à couver en couveuse ou sous des poules, avec les œufs de la ferme ou des œufs achetés. Gérimo prévoit le mirage et l'éclosion selon l'espèce (poule 21 jours, pintade 27, canard 28), les met dans l'Agenda et prévient. Au mirage, on retire les œufs clairs ; à l'éclosion, les poussins vont dans un nouveau lot créé tout seul, dans un lot existant, ou à la vente. Taux de fécondité et d'éclosion affichés."
-    },
-    {
-     "titre": "Ferme : icônes simples partout",
-     "apport": "Dans la Ferme, chaque espèce et chaque objet a son icône simple et colorée (poule, coq, canard, lapin, porc, mouton, chèvre, bœuf, poisson, sac, seringue, œuf, bâtiment…), à la place des dessins. La carte « Ferme » de l'accueil a aussi son icône simple, et la rubrique « Lots » une nouvelle icône."
-    },
-    {
-     "titre": "Dépenses : les achats de la ferme dedans",
-     "apport": "Le module Dépenses regroupe maintenant les dépenses, les achats d'aliments et de produits de la ferme, « Ce que je dois » et les fournisseurs."
-    },
-    {
-     "titre": "Ferme : rubriques dans l'ordre du travail",
-     "apport": "Les rubriques de la Ferme suivent l'ordre où l'on travaille : bâtiments et animaux, lots, fiches techniques, suivi du jour, stock, santé, pesées, reproduction, œufs, couvoir, statistiques."
-    },
-    {
-     "titre": "Ferme : fiches techniques en tableau",
-     "apport": "« Fiches techniques » remplace « Animaux (fiches) » : un tableau à remplir directement, une ligne par animal (numéro, nom, sexe, race, naissance, âge à l'arrivée, parents, colonnes propres à l'espèce, caractéristiques, santé, poids). L'âge se calcule tout seul ; un seul bouton enregistre toutes les lignes."
-    },
-    {
-     "titre": "Ferme : bilan à imprimer",
-     "apport": "Dans Rentabilité, le bouton « Bilan à imprimer (PDF) » donne le bilan de la période choisie : revenus, charges, bénéfice, d'où vient l'argent et où il va, mois par mois, par espèce, par lot et les pertes."
-    },
-    {
-     "titre": "Ferme : nouvelles couleurs",
-     "apport": "Dans la Ferme, les cartes de chiffres et les en-têtes des tableaux sont en marron clair, les autres cadres en blanc. Le menu et le bandeau du haut gardent les couleurs habituelles de Gérimo."
-    },
-    {
-     "titre": "Ferme : le vétérinaire dans Santé",
-     "apport": "Les visites du vétérinaire se trouvent maintenant dans la rubrique Santé, sous les vaccins et les traitements."
-    },
-    {
-     "titre": "Loyer payé en fin de mois par défaut",
-     "apport": "Un nouveau contrat est proposé « payé en fin de mois », le cas le plus courant. Les contrats repris d’un ancien fichier passent tous en fin de mois : corrigez seulement les quelques locataires qui paient en début de mois (Contrats → Modifier)."
-    },
-    {
-     "titre": "Contrat : date de prise d’effet et date du jour",
-     "apport": "Le contrat de bail distingue la date à laquelle il prend effet et la date à laquelle il est établi. Les deux sont imprimées sur le contrat."
-    },
-    {
-     "titre": "Contrat sans avance",
-     "apport": "« Aucune avance » est maintenant possible : le locataire ne verse que la caution à l’entrée."
-    },
-    {
-     "titre": "Caution et avance sur le reçu",
-     "apport": "Le reçu de paiement indique la caution et l’avance prévues au contrat. Pour un locataire repris d’un ancien fichier, elles sont notées « versées » : on ne les lui redemande pas."
-    },
-    {
-     "titre": "Rapports : chaque loyer dans son mois",
-     "apport": "Dans Rapports & statistiques, le rapport par bien et les relevés des propriétaires, un loyer compte dans le mois qu’il paie, comme l’état des loyers de l’agence : le loyer d’octobre payé le 3 novembre compte en octobre, et plusieurs mois payés d’un coup comptent chacun dans leur mois. La caution compte au mois où elle est reçue. L’accueil, lui, montre toujours l’argent reçu ce mois-ci."
-    },
-    {
-     "titre": "Rapports : part de l’agence et part des propriétaires",
-     "apport": "Le rapport détaillé et les statistiques montrent clairement la part de l’agence (commission), la part des propriétaires, les dépenses des propriétaires et celles de l’agence, puis le net à reverser, au total, par propriétaire et par bien."
-    },
-    {
-     "titre": "Rapport annuel par bien",
-     "apport": "Dans Rapports → rapport par bien, choisissez « Année 2026 » (ou une année passée) : en plus du tableau des logements, un tableau mois par mois montre les loyers encaissés, la part de l’agence, la part du propriétaire, les dépenses, le net à reverser et les impayés. À imprimer en PDF ou à exporter vers Excel."
-    },
-    {
-     "titre": "Rapport par locataire : qui est bon payeur ?",
-     "apport": "Dans le rapport par bien, choisissez « Par locataire » : chaque locataire reçoit une appréciation (bon payeur, irrégulier, mauvais payeur), avec ses mois payés à temps, en retard ou impayés et son retard moyen. Un clic sur un locataire montre son détail mois par mois. À imprimer en PDF ou à exporter vers Excel."
-    },
-    {
-     "titre": "Logement réservé par le propriétaire",
-     "apport": "Quand un propriétaire occupe lui-même un de ses logements, le bouton à clé (Biens, sur la ligne du logement) le marque « Réservé par le propriétaire » : il n’est plus compté comme libre. Le même bouton le remet libre quand le propriétaire s’en va."
-    },
-    {
-     "titre": "Taux d’occupation plus juste",
-     "apport": "Le taux d’occupation ne compte plus que les logements occupés et les logements libres. Les logements réservés et ceux en maintenance sont affichés à part, partout (accueil, biens, rapports, statistiques)."
-    },
-    {
-     "titre": "Rapport par bien : plusieurs cités sur le même document",
-     "apport": "Dans Rapports → rapport par bien, le bouton des biens ouvre une liste à cocher avec sa recherche : choisissez une cité, plusieurs (par exemple toutes celles d’un même propriétaire, en tapant son nom) ou tous les biens. Leurs rapports s’affichent, s’impriment en un seul PDF et s’exportent dans un seul fichier Excel. « Par logement » s’appelle maintenant « Par bien »."
-    },
-    {
-     "titre": "Rapport par bien : barre de recherche",
-     "apport": "Une barre « Rechercher ici... » filtre le rapport pendant la frappe : nom du bien, numéro de logement, locataire ou contact."
-    },
-    {
-     "titre": "Historique des anciens classeurs dans les rapports",
-     "apport": "Paramètres → Reprise de données accepte maintenant un « Historique des loyers » : ce que chaque locataire a versé, mois par mois, dans les anciens classeurs de l’agence. Le rapport par bien, le rapport annuel, le rapport par locataire, les statistiques et les relevés des propriétaires montrent alors aussi les mois d’avant Gérimo. Les locataires partis avant Gérimo apparaissent comme « anciens locataires ». Cet historique ne crée ni contrat, ni impayé, ni encaissement, et l’import peut être annulé."
-    }
-   ]
   }
  ],
  "nouveautes": [
+  {
+   "date": "21/12/2026",
+   "texte": "Rapport par bien : début ou fin de mois : Dans le rapport par bien (écran, PDF et Excel), les locataires qui paient en début de mois s'affichent en bleu, ceux qui paient en fin de mois en noir. Une petite légende le rappelle sous le tableau. La barre de recherche du rapport est plus courte et placée à droite."
+  },
+  {
+   "date": "21/12/2026",
+   "texte": "Encaisser un loyer : « Loyer mensuel » d'office : En ouvrant l'encaissement d'un loyer, le motif proposé est toujours « Loyer mensuel ». Pour la caution et l'avance, il suffit de choisir « Caution/avance » dans la liste."
+  },
+  {
+   "date": "21/12/2026",
+   "texte": "Caution et avance enregistrées avec le contrat : En enregistrant un nouveau bail, la case « Versées à la signature » (cochée d'office) enregistre la caution et les mois d'avance en même temps que le contrat, avec leur mode de paiement : plus besoin de passer par Loyers. Les mois d'avance s'affichent aussitôt « Payé » dans Loyers, où se trouvent leur reçu et leur quittance. Les reçus n'écrivent plus « non versée » à côté de la caution."
+  },
+  {
+   "date": "21/12/2026",
+   "texte": "Exporter un contrat en PDF ou en Word : Sur chaque contrat (location ou gestion), le bouton « Exporter » propose deux choix : PDF, prêt à imprimer, ou Word, déjà rempli avec les informations du contrat, pour le modifier avant de l'imprimer."
+  },
+  {
+   "date": "21/12/2026",
+   "texte": "Argent du propriétaire : avec ou sans son accord : Dans Paramètres → Réglages, vous choisissez si une dépense à la charge du propriétaire est retirée d'office de son reversement (comme avant) ou seulement avec son accord. Dans ce cas, la dépense indique comment il a donné son accord (appel, WhatsApp / SMS, écrit) ou « En attente » : elle n'est retirée qu'une fois l'accord noté, avec le bouton « Accord reçu » de sa fiche."
+  },
+  {
+   "date": "21/12/2026",
+   "texte": "Encaisser un loyer : recherche du locataire : Au-dessus de la liste des contrats, un champ « Rechercher le locataire » : on tape un nom, un téléphone, un logement ou un numéro de contrat, et la liste ne garde que les contrats qui correspondent. S'il n'en reste qu'un, il est choisi tout seul. Plus besoin de faire défiler une longue liste."
+  },
+  {
+   "date": "21/12/2026",
+   "texte": "Page de connexion épurée : Les champs de connexion n'affichent plus d'exemple grisé (comme « awa.kone ») : seulement leur titre."
+  },
+  {
+   "date": "21/12/2026",
+   "texte": "Contrat de gestion avec le propriétaire : Contrats s'ouvre sur deux tuiles : « Contrat de location » (les baux des locataires) et « Contrat de gestion » (Admin). Le contrat de gestion lie l'agence à un propriétaire pour un de ses biens : commission de l'agence, jour de reversement, dates et conditions particulières. Il s'imprime en PDF, prêt à signer, et sa commission devient celle du bien, déduite à chaque encaissement. Un article règle les retards et impayés des locataires : l'agence n'avance jamais les loyers, un loyer payé en retard est reversé au reversement suivant, relances puis mise en demeure au 15, l'agence agit seule (résiliation, expulsion, justice, départs des locataires) en informant le propriétaire, la remise en état entre deux locataires (la caution répare ce que le locataire a abîmé, jamais les grosses réparations du bâtiment, à la charge du propriétaire) et l'argent du propriétaire, jamais dépensé sans son accord : il autorise l'agence à l'utiliser ou paie lui-même, et la pénalité de retard telle que réglée dans les Réglages. « Gestion immobilière » n'est plus proposé comme type de bail."
+  },
+  {
+   "date": "21/12/2026",
+   "texte": "Supprimer un contrat : L'Admin peut maintenant supprimer un contrat même s'il a déjà des paiements, des reçus ou un état des lieux (mot de passe Admin redemandé). Le contrat disparaît des listes et part dans la Corbeille avec tout ce qui en dépend ; « Restaurer » le remet tel qu'il était, mois payés et reçus compris."
+  },
+  {
+   "date": "21/12/2026",
+   "texte": "Corbeille à portée de main : Une icône Corbeille, sous « Signaler un problème » dans la barre de droite (Admin), montre tout ce qui a été supprimé. Le bouton Rafraîchir reste bien à l'écart des autres icônes. Chaque élément a son bouton « Restaurer ». Les suppressions de la Boutique, du Mobile Money et de la Ferme peuvent aussi être restaurées."
+  },
+  {
+   "date": "21/12/2026",
+   "texte": "État des lieux : « Total des clés/trousseau » : Dans le tableau des clés (écran et PDF), la colonne s'appelle maintenant « Total des clés/trousseau »."
+  },
   {
    "date": "02/12/2026",
    "texte": "Encaisser des arriérés : Nouveau bouton dans Loyers pour les mois qu'un locataire devait avant que Gérimo ne compte ses loyers. On cherche le locataire, on le choisit, on indique le nombre de mois dus (au loyer de l'époque) et le montant versé : Gérimo montre les mois soldés et ce qui reste, le surplus restant sur le mois suivant. Reçu détaillé, quittance de recouvrement pour les mois soldés, confirmation WhatsApp avec le reste, et liste des arriérés à recouvrer. L'argent apparaît dans la Trésorerie et les Rapports du mois (commission comprise), sans mettre le locataire en retard ni lui donner de pénalité. Marche aussi hors réseau : bon provisoire tout de suite, reçu officiel au retour du serveur. Si le locataire verse plus que ses arriérés, ceux-ci sont soldés et le surplus paie ses prochains loyers (mois complets), avec un second reçu et sa quittance."
@@ -420,50 +332,6 @@
   {
    "date": "02/12/2026",
    "texte": "Case de remise de la pénalité toujours visible : À l'encaissement d'un loyer, la case « Remettre la pénalité de retard » reste toujours affichée. Quand il n'y a pas de pénalité, elle l'indique (pas de retard, ou pénalités arrêtées dans les Réglages)."
-  },
-  {
-   "date": "27/11/2026",
-   "texte": "Améliorations et corrections : Le logiciel est plus fiable et plus agréable."
-  },
-  {
-   "date": "26/11/2026",
-   "texte": "Améliorations et corrections : Le logiciel est plus fiable et plus agréable."
-  },
-  {
-   "date": "25/11/2026",
-   "texte": "Formulaires plus lisibles : Le champ dans lequel on écrit est entouré d'un contour bien plus épais. Les montants (loyer, caution, avance, prix…) s'écrivent en gras et en terracotta. Dans le contrat : « Loyer payé en » à côté du montant du loyer, caution et avance sur la même ligne, et « Statut du contrat » avec « Date du jour » en dernier."
-  },
-  {
-   "date": "25/11/2026",
-   "texte": "Relancer tous les retards : Dans Loyers, le bouton « Relancer les retards (n) » prépare d'un coup les messages WhatsApp de tous les locataires en retard : il ne reste qu'à appuyer sur Envoyer pour chacun, l'un après l'autre."
-  },
-  {
-   "date": "25/11/2026",
-   "texte": "Récapitulatif du matin : À la première ouverture de la journée, une fenêtre résume ce qui vous attend : loyers attendus dans les 5 jours, retards (avec un bouton pour relancer), contrats qui se terminent bientôt, états des lieux à faire. Une ligne touchée mène directement au bon écran."
-  },
-  {
-   "date": "25/11/2026",
-   "texte": "Recherche par téléphone : Tapez le numéro d'un locataire dans la barre de recherche : sa fiche rapide s'affiche en tête (logement, loyer, ce qu'il doit ou « À jour »), avec les boutons Encaisser, Voir le contrat et WhatsApp."
-  },
-  {
-   "date": "25/11/2026",
-   "texte": "Photo sur l'élément abîmé : Dans l'état des lieux, chaque élément (robinet, carrelage, porte…) a son propre appareil photo. La photo s'affiche sous la ligne de l'élément, et le PDF l'imprime juste sous la ligne concernée."
-  },
-  {
-   "date": "25/11/2026",
-   "texte": "Photos d'entrée et de sortie côte à côte : À l'état des lieux de sortie, les photos prises à l'entrée s'affichent à côté de celles de la sortie, à l'écran comme dans le PDF : on voit d'un coup d'œil ce qui s'est abîmé."
-  },
-  {
-   "date": "25/11/2026",
-   "texte": "Travaux à prévoir après un départ : À la sortie, Gérimo dresse la liste de ce qui s'est abîmé et des clés non rendues. On note un coût estimé pour chaque réparation (total en bas, repris dans le PDF), et le bouton « Dépense » prépare la dépense de réparation déjà remplie."
-  },
-  {
-   "date": "25/11/2026",
-   "texte": "Erreurs sous le bon champ : Quand une saisie ne va pas, le message s'affiche en rouge juste sous le champ concerné, qui est entouré de rouge ; l'écran va directement dessus. Le rouge disparaît dès qu'on corrige."
-  },
-  {
-   "date": "25/11/2026",
-   "texte": "Champs obligatoires repérés : Un petit point terracotta après le titre signale les champs à remplir obligatoirement."
   }
  ],
  "modules": [
@@ -557,7 +425,8 @@
   "urllib.request",
   "uuid",
   "winreg",
+  "xml.sax.saxutils",
   "zipfile"
  ],
- "fichier": "paquets/Gerimo-1.339.zip"
+ "fichier": "paquets/Gerimo-1.358.zip"
 }
