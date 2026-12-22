@@ -1,10 +1,31 @@
 {
- "version": "1.358",
- "numero": 358,
- "date": "21/12/2026",
+ "version": "1.360",
+ "numero": 360,
+ "date": "22/12/2026",
  "versions": [
   {
+   "version": "1.360",
+   "elements": [
+    {
+     "titre": "Nouveau reçu de la caution et de l'avance",
+     "apport": "Le reçu sert maintenant à l'argent versé à la signature du contrat : la somme (en chiffres, puis en lettres), l'objet, le logement loué, le loyer et le mode de paiement, puis la caution, l'avance et le reste à payer, avec les mois couverts par l'avance juste en dessous. Il s'ouvre dès l'enregistrement du contrat, et se retrouve par le bouton « Reçu » de chaque contrat. Dans Loyers, un loyer réglé n'a plus que sa quittance ; le versement partiel garde son reçu."
+    },
+    {
+     "titre": "Logo plus grand sur les documents",
+     "apport": "Le logo de votre entreprise est imprimé plus grand sur les reçus, quittances, contrats (PDF et Word) et rapports."
+    },
+    {
+     "titre": "Jusqu'à 12 mois d'avance",
+     "apport": "Un contrat peut maintenant prévoir de 1 à 12 mois d'avance, pour les locataires (administrations par exemple) qui paient un an d'un coup."
+    }
+   ],
+   "numero": 360,
+   "date": "22/12/2026"
+  },
+  {
    "version": "1.358",
+   "numero": 358,
+   "date": "21/12/2026",
    "elements": [
     {
      "titre": "Rapport par bien : début ou fin de mois",
@@ -50,9 +71,7 @@
      "titre": "État des lieux : « Total des clés/trousseau »",
      "apport": "Dans le tableau des clés (écran et PDF), la colonne s'appelle maintenant « Total des clés/trousseau »."
     }
-   ],
-   "numero": 358,
-   "date": "21/12/2026"
+   ]
   },
   {
    "version": "1.339",
@@ -255,24 +274,21 @@
      "apport": "Le logiciel est plus fiable et plus agréable."
     }
    ]
-  },
-  {
-   "version": "1.290",
-   "numero": 290,
-   "date": "23/11/2026",
-   "elements": [
-    {
-     "titre": "Améliorations et corrections",
-     "apport": "Le logiciel est plus fiable et plus agréable."
-    },
-    {
-     "titre": "Quittance plus courte",
-     "apport": "La quittance de loyer n’imprime plus le paragraphe « … déclare avoir reçu …, sous réserve de tous droits » : elle commence directement par le locataire, le logement, la période et la somme."
-    }
-   ]
   }
  ],
  "nouveautes": [
+  {
+   "date": "22/12/2026",
+   "texte": "Nouveau reçu de la caution et de l'avance : Le reçu sert maintenant à l'argent versé à la signature du contrat : la somme (en chiffres, puis en lettres), l'objet, le logement loué, le loyer et le mode de paiement, puis la caution, l'avance et le reste à payer, avec les mois couverts par l'avance juste en dessous. Il s'ouvre dès l'enregistrement du contrat, et se retrouve par le bouton « Reçu » de chaque contrat. Dans Loyers, un loyer réglé n'a plus que sa quittance ; le versement partiel garde son reçu."
+  },
+  {
+   "date": "22/12/2026",
+   "texte": "Logo plus grand sur les documents : Le logo de votre entreprise est imprimé plus grand sur les reçus, quittances, contrats (PDF et Word) et rapports."
+  },
+  {
+   "date": "22/12/2026",
+   "texte": "Jusqu'à 12 mois d'avance : Un contrat peut maintenant prévoir de 1 à 12 mois d'avance, pour les locataires (administrations par exemple) qui paient un an d'un coup."
+  },
   {
    "date": "21/12/2026",
    "texte": "Rapport par bien : début ou fin de mois : Dans le rapport par bien (écran, PDF et Excel), les locataires qui paient en début de mois s'affichent en bleu, ceux qui paient en fin de mois en noir. Une petite légende le rappelle sous le tableau. La barre de recherche du rapport est plus courte et placée à droite."
@@ -320,18 +336,6 @@
   {
    "date": "02/12/2026",
    "texte": "Encaisser des arriérés : Nouveau bouton dans Loyers pour les mois qu'un locataire devait avant que Gérimo ne compte ses loyers. On cherche le locataire, on le choisit, on indique le nombre de mois dus (au loyer de l'époque) et le montant versé : Gérimo montre les mois soldés et ce qui reste, le surplus restant sur le mois suivant. Reçu détaillé, quittance de recouvrement pour les mois soldés, confirmation WhatsApp avec le reste, et liste des arriérés à recouvrer. L'argent apparaît dans la Trésorerie et les Rapports du mois (commission comprise), sans mettre le locataire en retard ni lui donner de pénalité. Marche aussi hors réseau : bon provisoire tout de suite, reçu officiel au retour du serveur. Si le locataire verse plus que ses arriérés, ceux-ci sont soldés et le surplus paie ses prochains loyers (mois complets), avec un second reçu et sa quittance."
-  },
-  {
-   "date": "02/12/2026",
-   "texte": "Écrans plus légers : Moins de phrases d'explication dans les pages, fenêtres et formulaires : on voit les titres et les champs. Les indications utiles s'affichent en court quand la souris passe sur le champ (sur téléphone, quand on le touche)."
-  },
-  {
-   "date": "02/12/2026",
-   "texte": "Mois payés dans une liste déroulante : À l'encaissement d'un loyer, un seul champ « Mois payés » résume le choix (par exemple « novembre 2026 → janvier 2027 · 3 mois, dont 1 en retard ») ; un clic ouvre la liste des mois à cocher. Le formulaire est plus léger."
-  },
-  {
-   "date": "02/12/2026",
-   "texte": "Case de remise de la pénalité toujours visible : À l'encaissement d'un loyer, la case « Remettre la pénalité de retard » reste toujours affichée. Quand il n'y a pas de pénalité, elle l'indique (pas de retard, ou pénalités arrêtées dans les Réglages)."
   }
  ],
  "modules": [
@@ -428,5 +432,5 @@
   "xml.sax.saxutils",
   "zipfile"
  ],
- "fichier": "paquets/Gerimo-1.358.zip"
+ "fichier": "paquets/Gerimo-1.360.zip"
 }
