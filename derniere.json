@@ -1,10 +1,27 @@
 {
- "version": "1.360",
- "numero": 360,
+ "version": "1.363",
+ "numero": 363,
  "date": "22/12/2026",
  "versions": [
   {
+   "version": "1.363",
+   "elements": [
+    {
+     "titre": "Reçu de la caution et de l'avance pour les anciens contrats",
+     "apport": "Le bouton « Reçu » apparaît aussi sur les contrats dont la caution et l'avance ont été versées avant Gérimo : le reçu reprend les montants prévus au contrat, à la date du contrat. Ce n'est qu'un document : rien n'est ajouté à la caisse."
+    },
+    {
+     "titre": "Reçu seulement quand il le faut",
+     "apport": "Dans Loyers et dans Arriérés, un mois soldé n'a que sa quittance ; le reçu reste pour un versement partiel. Le reçu de la caution et de l'avance se trouve sur le contrat."
+    }
+   ],
+   "numero": 363,
+   "date": "22/12/2026"
+  },
+  {
    "version": "1.360",
+   "numero": 360,
+   "date": "22/12/2026",
    "elements": [
     {
      "titre": "Nouveau reçu de la caution et de l'avance",
@@ -18,9 +35,7 @@
      "titre": "Jusqu'à 12 mois d'avance",
      "apport": "Un contrat peut maintenant prévoir de 1 à 12 mois d'avance, pour les locataires (administrations par exemple) qui paient un an d'un coup."
     }
-   ],
-   "numero": 360,
-   "date": "22/12/2026"
+   ]
   },
   {
    "version": "1.358",
@@ -263,20 +278,17 @@
      "apport": "Si la page de connexion ne s'est pas chargée correctement dans le navigateur, Gérimo l'explique en rouge (avec la raison et quoi faire) au lieu de simplement vider les cases. De même, si le mot de passe est bon mais que le navigateur refuse de garder la connexion (cookies bloqués), Gérimo le dit et indique le réglage à changer."
     }
    ]
-  },
-  {
-   "version": "1.293",
-   "numero": 293,
-   "date": "23/11/2026",
-   "elements": [
-    {
-     "titre": "Améliorations et corrections",
-     "apport": "Le logiciel est plus fiable et plus agréable."
-    }
-   ]
   }
  ],
  "nouveautes": [
+  {
+   "date": "22/12/2026",
+   "texte": "Reçu de la caution et de l'avance pour les anciens contrats : Le bouton « Reçu » apparaît aussi sur les contrats dont la caution et l'avance ont été versées avant Gérimo : le reçu reprend les montants prévus au contrat, à la date du contrat. Ce n'est qu'un document : rien n'est ajouté à la caisse."
+  },
+  {
+   "date": "22/12/2026",
+   "texte": "Reçu seulement quand il le faut : Dans Loyers et dans Arriérés, un mois soldé n'a que sa quittance ; le reçu reste pour un versement partiel. Le reçu de la caution et de l'avance se trouve sur le contrat."
+  },
   {
    "date": "22/12/2026",
    "texte": "Nouveau reçu de la caution et de l'avance : Le reçu sert maintenant à l'argent versé à la signature du contrat : la somme (en chiffres, puis en lettres), l'objet, le logement loué, le loyer et le mode de paiement, puis la caution, l'avance et le reste à payer, avec les mois couverts par l'avance juste en dessous. Il s'ouvre dès l'enregistrement du contrat, et se retrouve par le bouton « Reçu » de chaque contrat. Dans Loyers, un loyer réglé n'a plus que sa quittance ; le versement partiel garde son reçu."
@@ -328,14 +340,6 @@
   {
    "date": "21/12/2026",
    "texte": "Corbeille à portée de main : Une icône Corbeille, sous « Signaler un problème » dans la barre de droite (Admin), montre tout ce qui a été supprimé. Le bouton Rafraîchir reste bien à l'écart des autres icônes. Chaque élément a son bouton « Restaurer ». Les suppressions de la Boutique, du Mobile Money et de la Ferme peuvent aussi être restaurées."
-  },
-  {
-   "date": "21/12/2026",
-   "texte": "État des lieux : « Total des clés/trousseau » : Dans le tableau des clés (écran et PDF), la colonne s'appelle maintenant « Total des clés/trousseau »."
-  },
-  {
-   "date": "02/12/2026",
-   "texte": "Encaisser des arriérés : Nouveau bouton dans Loyers pour les mois qu'un locataire devait avant que Gérimo ne compte ses loyers. On cherche le locataire, on le choisit, on indique le nombre de mois dus (au loyer de l'époque) et le montant versé : Gérimo montre les mois soldés et ce qui reste, le surplus restant sur le mois suivant. Reçu détaillé, quittance de recouvrement pour les mois soldés, confirmation WhatsApp avec le reste, et liste des arriérés à recouvrer. L'argent apparaît dans la Trésorerie et les Rapports du mois (commission comprise), sans mettre le locataire en retard ni lui donner de pénalité. Marche aussi hors réseau : bon provisoire tout de suite, reçu officiel au retour du serveur. Si le locataire verse plus que ses arriérés, ceux-ci sont soldés et le surplus paie ses prochains loyers (mois complets), avec un second reçu et sa quittance."
   }
  ],
  "modules": [
@@ -432,5 +436,5 @@
   "xml.sax.saxutils",
   "zipfile"
  ],
- "fichier": "paquets/Gerimo-1.360.zip"
+ "fichier": "paquets/Gerimo-1.363.zip"
 }
