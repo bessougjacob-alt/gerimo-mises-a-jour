@@ -1,10 +1,51 @@
 {
- "version": "1.363",
- "numero": 363,
- "date": "22/12/2026",
+ "version": "1.374",
+ "numero": 374,
+ "date": "25/12/2026",
  "versions": [
   {
+   "version": "1.374",
+   "elements": [
+    {
+     "titre": "À propos plus léger",
+     "apport": "Paramètres → À propos va à l'essentiel : version, licence, métiers et code du PC. Les explications sont dans les bulles d'aide, et la case pour coller une clé s'ouvre seulement si vous en avez reçu une."
+    },
+    {
+     "titre": "Courte durée dans les rapports",
+     "apport": "Les séjours des résidences meublées comptent enfin dans les rapports, l'aperçu du mois, les statistiques et le rapport par bien, toujours à part des loyers pour bien les distinguer. Ils entrent aussi dans la part du propriétaire."
+    },
+    {
+     "titre": "Courte durée mois par mois",
+     "apport": "L'écran Courte durée suit le mois affiché : en changeant de mois avec les flèches, les chiffres et la liste des séjours changent aussi. « Déjà encaissé » s'affiche à côté de « Reste à encaisser »."
+    },
+    {
+     "titre": "Devis et factures",
+     "apport": "Nouveau dans le menu Outils : faites vos devis et vos factures dans Gérimo (numéro, totaux, TVA et montant en lettres automatiques, PDF prêt à imprimer). Un devis accepté devient une facture en un clic. Pour chaque facture, vous choisissez si l'argent entre en caisse ou si c'est un simple document."
+    },
+    {
+     "titre": "Encaisser une facture",
+     "apport": "Une facture dont l'argent entre en caisse s'encaisse en une ou plusieurs fois, avec son reçu. L'argent reçu apparaît dans la Trésorerie et la comptabilité, et les factures à encaisser sont rappelées dans les notifications."
+    },
+    {
+     "titre": "Trois modèles de devis et de factures",
+     "apport": "Classique, Moderne ou Administratif (noir et blanc, pour les mairies, les banques et les ONG) : choisissez la présentation selon le client, et changez-la à tout moment."
+    },
+    {
+     "titre": "Devis et factures en Word et Excel",
+     "apport": "Téléchargez un devis ou une facture en Word ou en Excel, dans son modèle, pour le retoucher. Dans Excel, les totaux et la TVA se recalculent tout seuls si vous changez une quantité ou un prix."
+    },
+    {
+     "titre": "Vos propres modèles de devis et factures",
+     "apport": "Dans Devis & factures, tuile « Mes modèles » : ajoutez votre fichier Word ou Excel habituel, avec des repères comme {client} ou {total}. Gérimo le remplit avec le devis ou la facture de votre choix."
+    }
+   ],
+   "numero": 374,
+   "date": "25/12/2026"
+  },
+  {
    "version": "1.363",
+   "numero": 363,
+   "date": "22/12/2026",
    "elements": [
     {
      "titre": "Reçu de la caution et de l'avance pour les anciens contrats",
@@ -14,9 +55,7 @@
      "titre": "Reçu seulement quand il le faut",
      "apport": "Dans Loyers et dans Arriérés, un mois soldé n'a que sa quittance ; le reçu reste pour un versement partiel. Le reçu de la caution et de l'avance se trouve sur le contrat."
     }
-   ],
-   "numero": 363,
-   "date": "22/12/2026"
+   ]
   },
   {
    "version": "1.360",
@@ -263,24 +302,41 @@
      "apport": "Dans Paramètres → Reprise de données, l'Admin choisit le mois à partir duquel Gérimo compte les loyers : les anciennes données restent dans les anciens fichiers. Avant ce mois, plus aucun loyer dû, aucun impayé ni encaissement de loyer, et les cautions et avances des anciens locataires sont considérées comme versées. On peut aussi effacer les dépenses jusqu'à une date. Un aperçu montre tout ce qui sera effacé, une sauvegarde est faite juste avant et le mot de passe Admin est demandé."
     }
    ]
-  },
-  {
-   "version": "1.299",
-   "numero": 299,
-   "date": "24/11/2026",
-   "elements": [
-    {
-     "titre": "Démarrage plus sûr",
-     "apport": "Si Gérimo Pro Serveur est lancé deux fois au même moment (par exemple au démarrage de Windows et par un double-clic), il n'affiche plus le message d'erreur « La base de données n'a pas pu être préparée » : le deuxième lancement attend simplement le premier."
-    },
-    {
-     "titre": "Connexion : un message clair si la page est mal chargée",
-     "apport": "Si la page de connexion ne s'est pas chargée correctement dans le navigateur, Gérimo l'explique en rouge (avec la raison et quoi faire) au lieu de simplement vider les cases. De même, si le mot de passe est bon mais que le navigateur refuse de garder la connexion (cookies bloqués), Gérimo le dit et indique le réglage à changer."
-    }
-   ]
   }
  ],
  "nouveautes": [
+  {
+   "date": "25/12/2026",
+   "texte": "À propos plus léger : Paramètres → À propos va à l'essentiel : version, licence, métiers et code du PC. Les explications sont dans les bulles d'aide, et la case pour coller une clé s'ouvre seulement si vous en avez reçu une."
+  },
+  {
+   "date": "25/12/2026",
+   "texte": "Courte durée dans les rapports : Les séjours des résidences meublées comptent enfin dans les rapports, l'aperçu du mois, les statistiques et le rapport par bien, toujours à part des loyers pour bien les distinguer. Ils entrent aussi dans la part du propriétaire."
+  },
+  {
+   "date": "25/12/2026",
+   "texte": "Courte durée mois par mois : L'écran Courte durée suit le mois affiché : en changeant de mois avec les flèches, les chiffres et la liste des séjours changent aussi. « Déjà encaissé » s'affiche à côté de « Reste à encaisser »."
+  },
+  {
+   "date": "25/12/2026",
+   "texte": "Devis et factures : Nouveau dans le menu Outils : faites vos devis et vos factures dans Gérimo (numéro, totaux, TVA et montant en lettres automatiques, PDF prêt à imprimer). Un devis accepté devient une facture en un clic. Pour chaque facture, vous choisissez si l'argent entre en caisse ou si c'est un simple document."
+  },
+  {
+   "date": "25/12/2026",
+   "texte": "Encaisser une facture : Une facture dont l'argent entre en caisse s'encaisse en une ou plusieurs fois, avec son reçu. L'argent reçu apparaît dans la Trésorerie et la comptabilité, et les factures à encaisser sont rappelées dans les notifications."
+  },
+  {
+   "date": "25/12/2026",
+   "texte": "Trois modèles de devis et de factures : Classique, Moderne ou Administratif (noir et blanc, pour les mairies, les banques et les ONG) : choisissez la présentation selon le client, et changez-la à tout moment."
+  },
+  {
+   "date": "25/12/2026",
+   "texte": "Devis et factures en Word et Excel : Téléchargez un devis ou une facture en Word ou en Excel, dans son modèle, pour le retoucher. Dans Excel, les totaux et la TVA se recalculent tout seuls si vous changez une quantité ou un prix."
+  },
+  {
+   "date": "25/12/2026",
+   "texte": "Vos propres modèles de devis et factures : Dans Devis & factures, tuile « Mes modèles » : ajoutez votre fichier Word ou Excel habituel, avec des repères comme {client} ou {total}. Gérimo le remplit avec le devis ou la facture de votre choix."
+  },
   {
    "date": "22/12/2026",
    "texte": "Reçu de la caution et de l'avance pour les anciens contrats : Le bouton « Reçu » apparaît aussi sur les contrats dont la caution et l'avance ont été versées avant Gérimo : le reçu reprend les montants prévus au contrat, à la date du contrat. Ce n'est qu'un document : rien n'est ajouté à la caisse."
@@ -308,38 +364,6 @@
   {
    "date": "21/12/2026",
    "texte": "Encaisser un loyer : « Loyer mensuel » d'office : En ouvrant l'encaissement d'un loyer, le motif proposé est toujours « Loyer mensuel ». Pour la caution et l'avance, il suffit de choisir « Caution/avance » dans la liste."
-  },
-  {
-   "date": "21/12/2026",
-   "texte": "Caution et avance enregistrées avec le contrat : En enregistrant un nouveau bail, la case « Versées à la signature » (cochée d'office) enregistre la caution et les mois d'avance en même temps que le contrat, avec leur mode de paiement : plus besoin de passer par Loyers. Les mois d'avance s'affichent aussitôt « Payé » dans Loyers, où se trouvent leur reçu et leur quittance. Les reçus n'écrivent plus « non versée » à côté de la caution."
-  },
-  {
-   "date": "21/12/2026",
-   "texte": "Exporter un contrat en PDF ou en Word : Sur chaque contrat (location ou gestion), le bouton « Exporter » propose deux choix : PDF, prêt à imprimer, ou Word, déjà rempli avec les informations du contrat, pour le modifier avant de l'imprimer."
-  },
-  {
-   "date": "21/12/2026",
-   "texte": "Argent du propriétaire : avec ou sans son accord : Dans Paramètres → Réglages, vous choisissez si une dépense à la charge du propriétaire est retirée d'office de son reversement (comme avant) ou seulement avec son accord. Dans ce cas, la dépense indique comment il a donné son accord (appel, WhatsApp / SMS, écrit) ou « En attente » : elle n'est retirée qu'une fois l'accord noté, avec le bouton « Accord reçu » de sa fiche."
-  },
-  {
-   "date": "21/12/2026",
-   "texte": "Encaisser un loyer : recherche du locataire : Au-dessus de la liste des contrats, un champ « Rechercher le locataire » : on tape un nom, un téléphone, un logement ou un numéro de contrat, et la liste ne garde que les contrats qui correspondent. S'il n'en reste qu'un, il est choisi tout seul. Plus besoin de faire défiler une longue liste."
-  },
-  {
-   "date": "21/12/2026",
-   "texte": "Page de connexion épurée : Les champs de connexion n'affichent plus d'exemple grisé (comme « awa.kone ») : seulement leur titre."
-  },
-  {
-   "date": "21/12/2026",
-   "texte": "Contrat de gestion avec le propriétaire : Contrats s'ouvre sur deux tuiles : « Contrat de location » (les baux des locataires) et « Contrat de gestion » (Admin). Le contrat de gestion lie l'agence à un propriétaire pour un de ses biens : commission de l'agence, jour de reversement, dates et conditions particulières. Il s'imprime en PDF, prêt à signer, et sa commission devient celle du bien, déduite à chaque encaissement. Un article règle les retards et impayés des locataires : l'agence n'avance jamais les loyers, un loyer payé en retard est reversé au reversement suivant, relances puis mise en demeure au 15, l'agence agit seule (résiliation, expulsion, justice, départs des locataires) en informant le propriétaire, la remise en état entre deux locataires (la caution répare ce que le locataire a abîmé, jamais les grosses réparations du bâtiment, à la charge du propriétaire) et l'argent du propriétaire, jamais dépensé sans son accord : il autorise l'agence à l'utiliser ou paie lui-même, et la pénalité de retard telle que réglée dans les Réglages. « Gestion immobilière » n'est plus proposé comme type de bail."
-  },
-  {
-   "date": "21/12/2026",
-   "texte": "Supprimer un contrat : L'Admin peut maintenant supprimer un contrat même s'il a déjà des paiements, des reçus ou un état des lieux (mot de passe Admin redemandé). Le contrat disparaît des listes et part dans la Corbeille avec tout ce qui en dépend ; « Restaurer » le remet tel qu'il était, mois payés et reçus compris."
-  },
-  {
-   "date": "21/12/2026",
-   "texte": "Corbeille à portée de main : Une icône Corbeille, sous « Signaler un problème » dans la barre de droite (Admin), montre tout ce qui a été supprimé. Le bouton Rafraîchir reste bien à l'écart des autres icônes. Chaque élément a son bouton « Restaurer ». Les suppressions de la Boutique, du Mobile Money et de la Ferme peuvent aussi être restaurées."
   }
  ],
  "modules": [
@@ -354,6 +378,7 @@
   "calendar",
   "collections",
   "contextlib",
+  "copy",
   "cryptography",
   "cryptography.exceptions",
   "cryptography.hazmat.primitives",
@@ -393,7 +418,10 @@
   "math",
   "num2words",
   "openpyxl",
+  "openpyxl.cell.cell",
+  "openpyxl.drawing.image",
   "openpyxl.styles",
+  "openpyxl.worksheet.cell_range",
   "openpyxl.worksheet.datavalidation",
   "os",
   "pathlib",
@@ -436,5 +464,5 @@
   "xml.sax.saxutils",
   "zipfile"
  ],
- "fichier": "paquets/Gerimo-1.363.zip"
+ "fichier": "paquets/Gerimo-1.374.zip"
 }
