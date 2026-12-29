@@ -1,10 +1,27 @@
 {
- "version": "1.374",
- "numero": 374,
- "date": "25/12/2026",
+ "version": "1.381",
+ "numero": 381,
+ "date": "29/12/2026",
  "versions": [
   {
+   "version": "1.381",
+   "date": "29/12/2026",
+   "elements": [
+    {
+     "titre": "Payer mon abonnement",
+     "apport": "Paramètres → À propos : le montant à payer, les numéros Orange Money, Moov Money et Wave, et un bouton WhatsApp qui prépare le message pour Gérimo."
+    },
+    {
+     "titre": "Payer l'abonnement en ligne",
+     "apport": "Paramètres → À propos est prêt pour le paiement par Wave, Orange Money, Moov Money et carte Visa. Chaque bouton apparaît dès que Gérimo ouvre ce moyen de paiement, et l'abonnement se prolonge alors tout seul."
+    }
+   ],
+   "numero": 381
+  },
+  {
    "version": "1.374",
+   "numero": 374,
+   "date": "25/12/2026",
    "elements": [
     {
      "titre": "À propos plus léger",
@@ -38,9 +55,7 @@
      "titre": "Vos propres modèles de devis et factures",
      "apport": "Dans Devis & factures, tuile « Mes modèles » : ajoutez votre fichier Word ou Excel habituel, avec des repères comme {client} ou {total}. Gérimo le remplit avec le devis ou la facture de votre choix."
     }
-   ],
-   "numero": 374,
-   "date": "25/12/2026"
+   ]
   },
   {
    "version": "1.363",
@@ -291,20 +306,17 @@
      "apport": "Dans la liste des encaissements, chaque ligne a un cadre de couleur bien visible : jaune pour les locataires qui paient en début de mois, vert pour ceux qui paient en fin de mois (selon leur contrat), rouge pour ceux qui sont en retard aujourd'hui. Une petite légende rappelle les couleurs."
     }
    ]
-  },
-  {
-   "version": "1.304",
-   "numero": 304,
-   "date": "24/11/2026",
-   "elements": [
-    {
-     "titre": "Point de départ des loyers",
-     "apport": "Dans Paramètres → Reprise de données, l'Admin choisit le mois à partir duquel Gérimo compte les loyers : les anciennes données restent dans les anciens fichiers. Avant ce mois, plus aucun loyer dû, aucun impayé ni encaissement de loyer, et les cautions et avances des anciens locataires sont considérées comme versées. On peut aussi effacer les dépenses jusqu'à une date. Un aperçu montre tout ce qui sera effacé, une sauvegarde est faite juste avant et le mot de passe Admin est demandé."
-    }
-   ]
   }
  ],
  "nouveautes": [
+  {
+   "date": "29/12/2026",
+   "texte": "Payer mon abonnement : Paramètres → À propos : le montant à payer, les numéros Orange Money, Moov Money et Wave, et un bouton WhatsApp qui prépare le message pour Gérimo."
+  },
+  {
+   "date": "29/12/2026",
+   "texte": "Payer l'abonnement en ligne : Paramètres → À propos est prêt pour le paiement par Wave, Orange Money, Moov Money et carte Visa. Chaque bouton apparaît dès que Gérimo ouvre ce moyen de paiement, et l'abonnement se prolonge alors tout seul."
+  },
   {
    "date": "25/12/2026",
    "texte": "À propos plus léger : Paramètres → À propos va à l'essentiel : version, licence, métiers et code du PC. Les explications sont dans les bulles d'aide, et la case pour coller une clé s'ouvre seulement si vous en avez reçu une."
@@ -356,14 +368,6 @@
   {
    "date": "22/12/2026",
    "texte": "Jusqu'à 12 mois d'avance : Un contrat peut maintenant prévoir de 1 à 12 mois d'avance, pour les locataires (administrations par exemple) qui paient un an d'un coup."
-  },
-  {
-   "date": "21/12/2026",
-   "texte": "Rapport par bien : début ou fin de mois : Dans le rapport par bien (écran, PDF et Excel), les locataires qui paient en début de mois s'affichent en bleu, ceux qui paient en fin de mois en noir. Une petite légende le rappelle sous le tableau. La barre de recherche du rapport est plus courte et placée à droite."
-  },
-  {
-   "date": "21/12/2026",
-   "texte": "Encaisser un loyer : « Loyer mensuel » d'office : En ouvrant l'encaissement d'un loyer, le motif proposé est toujours « Loyer mensuel ». Pour la caution et l'avance, il suffit de choisir « Caution/avance » dans la liste."
   }
  ],
  "modules": [
@@ -464,5 +468,5 @@
   "xml.sax.saxutils",
   "zipfile"
  ],
- "fichier": "paquets/Gerimo-1.374.zip"
+ "fichier": "paquets/Gerimo-1.381.zip"
 }
