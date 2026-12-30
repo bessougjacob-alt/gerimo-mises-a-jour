@@ -1,10 +1,22 @@
 {
- "version": "1.381",
- "numero": 381,
- "date": "29/12/2026",
+ "version": "1.384",
+ "numero": 384,
+ "date": "30/12/2026",
  "versions": [
   {
+   "version": "1.384",
+   "date": "30/12/2026",
+   "elements": [
+    {
+     "titre": "Clic droit partout",
+     "apport": "Un clic droit sur une ligne (un appui long sur téléphone) propose tout de suite ses actions : encaisser, WhatsApp, PDF, modifier… Dans tous les métiers : immobilier, boutique, Mobile Money et ferme."
+    }
+   ],
+   "numero": 384
+  },
+  {
    "version": "1.381",
+   "numero": 381,
    "date": "29/12/2026",
    "elements": [
     {
@@ -15,8 +27,7 @@
      "titre": "Payer l'abonnement en ligne",
      "apport": "Paramètres → À propos est prêt pour le paiement par Wave, Orange Money, Moov Money et carte Visa. Chaque bouton apparaît dès que Gérimo ouvre ce moyen de paiement, et l'abonnement se prolonge alors tout seul."
     }
-   ],
-   "numero": 381
+   ]
   },
   {
    "version": "1.374",
@@ -295,20 +306,13 @@
      "apport": "Dans le formulaire d'encaissement, les mois du locataire s'affichent en cases à cocher (avec leur montant et ceux qui sont en retard) : on coche les mois que le locataire paie, et le nombre de mois, le montant et la période se mettent à jour tout seuls. Les mois se suivent toujours, en commençant par le plus ancien non payé."
     }
    ]
-  },
-  {
-   "version": "1.306",
-   "numero": 306,
-   "date": "24/11/2026",
-   "elements": [
-    {
-     "titre": "Encaissements en couleurs",
-     "apport": "Dans la liste des encaissements, chaque ligne a un cadre de couleur bien visible : jaune pour les locataires qui paient en début de mois, vert pour ceux qui paient en fin de mois (selon leur contrat), rouge pour ceux qui sont en retard aujourd'hui. Une petite légende rappelle les couleurs."
-    }
-   ]
   }
  ],
  "nouveautes": [
+  {
+   "date": "30/12/2026",
+   "texte": "Clic droit partout : Un clic droit sur une ligne (un appui long sur téléphone) propose tout de suite ses actions : encaisser, WhatsApp, PDF, modifier… Dans tous les métiers : immobilier, boutique, Mobile Money et ferme."
+  },
   {
    "date": "29/12/2026",
    "texte": "Payer mon abonnement : Paramètres → À propos : le montant à payer, les numéros Orange Money, Moov Money et Wave, et un bouton WhatsApp qui prépare le message pour Gérimo."
@@ -364,10 +368,6 @@
   {
    "date": "22/12/2026",
    "texte": "Logo plus grand sur les documents : Le logo de votre entreprise est imprimé plus grand sur les reçus, quittances, contrats (PDF et Word) et rapports."
-  },
-  {
-   "date": "22/12/2026",
-   "texte": "Jusqu'à 12 mois d'avance : Un contrat peut maintenant prévoir de 1 à 12 mois d'avance, pour les locataires (administrations par exemple) qui paient un an d'un coup."
   }
  ],
  "modules": [
@@ -468,5 +468,5 @@
   "xml.sax.saxutils",
   "zipfile"
  ],
- "fichier": "paquets/Gerimo-1.381.zip"
+ "fichier": "paquets/Gerimo-1.384.zip"
 }
