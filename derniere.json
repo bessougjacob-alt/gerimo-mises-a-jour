@@ -1,18 +1,29 @@
 {
- "version": "1.384",
- "numero": 384,
- "date": "30/12/2026",
+ "version": "1.386",
+ "numero": 386,
+ "date": "31/12/2026",
  "versions": [
   {
+   "version": "1.386",
+   "date": "31/12/2026",
+   "elements": [
+    {
+     "titre": "Clic droit sur les modules",
+     "apport": "Un clic droit (ou un appui long) sur un module de l'accueil ou du menu montre ses actions rapides et toutes ses rubriques : on va droit au but, sans ouvrir le module d'abord."
+    }
+   ],
+   "numero": 386
+  },
+  {
    "version": "1.384",
+   "numero": 384,
    "date": "30/12/2026",
    "elements": [
     {
      "titre": "Clic droit partout",
      "apport": "Un clic droit sur une ligne (un appui long sur téléphone) propose tout de suite ses actions : encaisser, WhatsApp, PDF, modifier… Dans tous les métiers : immobilier, boutique, Mobile Money et ferme."
     }
-   ],
-   "numero": 384
+   ]
   },
   {
    "version": "1.381",
@@ -295,20 +306,13 @@
      "apport": "La case « Remettre la pénalité de retard » du formulaire d'encaissement est maintenant proposée aussi à la Caisse et au Gestionnaire, pas seulement à l'Admin. Chaque remise reste notée sur l'encaissement avec le nom de la personne qui l'a accordée."
     }
    ]
-  },
-  {
-   "version": "1.308",
-   "numero": 308,
-   "date": "24/11/2026",
-   "elements": [
-    {
-     "titre": "Choisir les mois payés",
-     "apport": "Dans le formulaire d'encaissement, les mois du locataire s'affichent en cases à cocher (avec leur montant et ceux qui sont en retard) : on coche les mois que le locataire paie, et le nombre de mois, le montant et la période se mettent à jour tout seuls. Les mois se suivent toujours, en commençant par le plus ancien non payé."
-    }
-   ]
   }
  ],
  "nouveautes": [
+  {
+   "date": "31/12/2026",
+   "texte": "Clic droit sur les modules : Un clic droit (ou un appui long) sur un module de l'accueil ou du menu montre ses actions rapides et toutes ses rubriques : on va droit au but, sans ouvrir le module d'abord."
+  },
   {
    "date": "30/12/2026",
    "texte": "Clic droit partout : Un clic droit sur une ligne (un appui long sur téléphone) propose tout de suite ses actions : encaisser, WhatsApp, PDF, modifier… Dans tous les métiers : immobilier, boutique, Mobile Money et ferme."
@@ -364,10 +368,6 @@
   {
    "date": "22/12/2026",
    "texte": "Nouveau reçu de la caution et de l'avance : Le reçu sert maintenant à l'argent versé à la signature du contrat : la somme (en chiffres, puis en lettres), l'objet, le logement loué, le loyer et le mode de paiement, puis la caution, l'avance et le reste à payer, avec les mois couverts par l'avance juste en dessous. Il s'ouvre dès l'enregistrement du contrat, et se retrouve par le bouton « Reçu » de chaque contrat. Dans Loyers, un loyer réglé n'a plus que sa quittance ; le versement partiel garde son reçu."
-  },
-  {
-   "date": "22/12/2026",
-   "texte": "Logo plus grand sur les documents : Le logo de votre entreprise est imprimé plus grand sur les reçus, quittances, contrats (PDF et Word) et rapports."
   }
  ],
  "modules": [
@@ -468,5 +468,5 @@
   "xml.sax.saxutils",
   "zipfile"
  ],
- "fichier": "paquets/Gerimo-1.384.zip"
+ "fichier": "paquets/Gerimo-1.386.zip"
 }
